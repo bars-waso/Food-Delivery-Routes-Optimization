@@ -1,0 +1,11 @@
+CustomerID,Location,Latitude,Longitude,PreparationTime,DeliveryPriority,TrafficCategory
+1,Westlands,-1.2676,36.8108,8,2,Moderate
+2,Parklands,-1.2615,36.819,10,1,High
+3,Kilimani,-1.2921,36.7875,7,2,High
+4,Lavington,-1.2765,36.7665,12,3,Moderate
+5,Upper Hill,-1.3007,36.81,9,1,High
+6,South B,-1.3133,36.846,8,2,Moderate
+7,Eastleigh,-1.2795,36.85,11,3,High
+8,Karen,-1.3197,36.7073,15,1,Low
+9,Kasarani,-1.222,36.897,10,2,Moderate
+10,Embakasi,-1.3192,36.9,13,3,High
