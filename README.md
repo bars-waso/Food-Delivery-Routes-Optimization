@@ -39,12 +39,12 @@ The main objective is to reduce estimated delivery travel time by applying and c
 ```text
 Food_Delivery_Optimization/
 ├── data/
-├── scripts/
-├── results/
 ├── figures/
 ├── report/
+├── results/
+├── scripts/
 ├── .gitignore
-└── README.md
+└── README.md 
 ```
 
 ## ⚙️ Technologies Used
